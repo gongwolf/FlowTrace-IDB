@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use FlowTrace-IDB, please cite the paper below."
+title: "FlowTrace-IDB: An Integrated Benchmark for Network Intrusion Detection with Flow, Packet, and Label Alignment"
+authors:
+  - family-names: Gong
+    given-names: Qixu
+    affiliation: "New Mexico State University"
+  - family-names: Liu
+    given-names: Jiefei
+    affiliation: "New Mexico State University"
+  - family-names: Cao
+    given-names: Huiping
+    affiliation: "New Mexico State University"
+  - family-names: Misra
+    given-names: Satyajayant
+    affiliation: "New Mexico State University"
+  - family-names: Harikumar
+    given-names: Jayashree
+    affiliation: "DEVCOM Analysis Center, WSMR, New Mexico"
+preferred-citation:
+  type: conference-paper
+  title: "FlowTrace-IDB: An Integrated Benchmark for Network Intrusion Detection with Flow, Packet, and Label Alignment"
+  authors:
+    - family-names: Gong
+      given-names: Qixu
+    - family-names: Liu
+      given-names: Jiefei
+    - family-names: Cao
+      given-names: Huiping
+    - family-names: Misra
+      given-names: Satyajayant
+    - family-names: Harikumar
+      given-names: Jayashree
+  collection-title: "IEEE Military Communications Conference (MILCOM)"
+  year: 2026

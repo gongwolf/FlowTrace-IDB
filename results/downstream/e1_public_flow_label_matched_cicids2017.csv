@@ -1,0 +1,8 @@
+dataset,benchmark_mode,model,selected_feature_count,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,status,error
+CICIDS2017,cicflowmeter_paper_like,K-Nearest Neighbors,25,0.9421378732313177,0.8093297731820603,0.6720683050029554,0.6960787194069402,0.9454212776217832,0.9421378732313177,0.9155521717912902,ok,
+CICIDS2017,cicflowmeter_paper_like,Random Forest,25,0.9985164464028687,0.922551503372939,0.8881714128063586,0.8992905241031114,0.9985261015844304,0.9985164464028687,0.9985173098180682,ok,
+CICIDS2017,cicflowmeter_paper_like,"ID3 (Decision Tree, entropy)",25,0.998374987180258,0.9095044263533058,0.8897391418612697,0.893217254978939,0.9983988629675766,0.998374987180258,0.9983826767059436,ok,
+CICIDS2017,cicflowmeter_paper_like,AdaBoost,25,0.902412587041628,0.2555529382566727,0.18699638739292027,0.2103112330422234,0.8897366805034943,0.902412587041628,0.8864226538826755,ok,
+CICIDS2017,cicflowmeter_paper_like,MLPClassifier,25,0.9836402409050561,0.8674683582393973,0.6840871304727731,0.7008593830726477,0.9850937517377388,0.9836402409050561,0.983420114822047,ok,
+CICIDS2017,cicflowmeter_paper_like,Gaussian Naive Bayes,25,0.44825421636895396,0.2692936814258337,0.6449048716131157,0.23458059226470723,0.9562007505788619,0.44825421636895396,0.5824993536992024,ok,
+CICIDS2017,cicflowmeter_paper_like,Quadratic Discriminant Analysis,25,,,,,,,,failed,"The covariance matrix of class 12 is not full rank. When using `solver='svd'` the number of samples in each class should be more than the number of features, but class 12 has 17 samples and 25 features. Try using `solver='eigen'` and setting the parameter `shrinkage` for regularization."

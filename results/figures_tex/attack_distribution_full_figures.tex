@@ -1,0 +1,307 @@
+% Add these packages to the paper preamble if not already present:
+% \usepackage{pgfplots}
+% \pgfplotsset{compat=1.18}
+
+
+\begin{figure*}[htbp]
+\centering
+
+\begin{minipage}{0.95\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=\linewidth,
+    height=6.30cm,
+    xmin=0,
+    xmax=100,
+    ymin=0.5,
+    ymax=16.0,
+    xlabel={Flow \%},
+    title={CICIDS2017},
+    ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15},
+    yticklabels={heartbleed,web attack - sql injection,infiltration,web attack - xss,web attack - brute force,bot,dos slowhttptest,dos slowloris,ssh-patator,ftp-patator,dos goldeneye,ddos,portscan,dos hulk,benign},
+    tick label style={font=\scriptsize},
+    label style={font=\scriptsize},
+    title style={font=\scriptsize},
+    nodes near coords,
+    nodes near coords align={horizontal},
+    every node near coord/.append style={font=\tiny},
+    grid=major,
+]
+\addplot coordinates {
+(0.00,1)
+(0.00,2)
+(0.00,3)
+(0.02,4)
+(0.05,5)
+(0.07,6)
+(0.19,7)
+(0.20,8)
+(0.21,9)
+(0.28,10)
+(0.36,11)
+(4.53,12)
+(5.62,13)
+(8.14,14)
+(80.32,15)
+};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\caption{Full SQLite construction-stage attack-label distribution for CICIDS2017.}
+\label{fig:sqlite_attack_distribution_full:cicids2017}
+\end{figure*}
+
+
+\begin{figure*}[htbp]
+\centering
+
+\begin{minipage}{0.95\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=\linewidth,
+    height=4.60cm,
+    xmin=0,
+    xmax=100,
+    ymin=0.5,
+    ymax=11.0,
+    xlabel={Flow \%},
+    title={UNSW-NB15},
+    ytick={1,2,3,4,5,6,7,8,9,10},
+    yticklabels={worms,backdoor,analysis,shellcode,dos,reconnaissance,fuzzers,generic,exploits,normal},
+    tick label style={font=\scriptsize},
+    label style={font=\scriptsize},
+    title style={font=\scriptsize},
+    nodes near coords,
+    nodes near coords align={horizontal},
+    every node near coord/.append style={font=\tiny},
+    grid=major,
+]
+\addplot coordinates {
+(0.01,1)
+(0.02,2)
+(0.02,3)
+(0.07,4)
+(0.18,5)
+(0.58,6)
+(0.98,7)
+(1.17,8)
+(1.26,9)
+(95.71,10)
+};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\caption{Full SQLite construction-stage attack-label distribution for UNSW-NB15.}
+\label{fig:sqlite_attack_distribution_full:unsw_nb15}
+\end{figure*}
+
+
+\begin{figure*}[htbp]
+\centering
+
+\begin{minipage}{0.95\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=\linewidth,
+    height=7.66cm,
+    xmin=0,
+    xmax=100,
+    ymin=0.5,
+    ymax=20.0,
+    xlabel={Flow \%},
+    title={CICDDoS2019},
+    ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19},
+    yticklabels={webddos,udplag,benign,portmap,udp-lag,drdos\_ntp,ldap,drdos\_ldap,drdos\_ssdp,drdos\_udp,netbios,udp,drdos\_netbios,drdos\_mssql,drdos\_dns,drdos\_snmp,mssql,syn,tftp},
+    tick label style={font=\scriptsize},
+    label style={font=\scriptsize},
+    title style={font=\scriptsize},
+    nodes near coords,
+    nodes near coords align={horizontal},
+    every node near coord/.append style={font=\tiny},
+    grid=major,
+]
+\addplot coordinates {
+(0.00,1)
+(0.00,2)
+(0.16,3)
+(0.27,4)
+(0.52,5)
+(1.71,6)
+(2.72,7)
+(3.10,8)
+(3.71,9)
+(4.45,10)
+(5.19,11)
+(5.49,12)
+(5.81,13)
+(6.42,14)
+(7.20,15)
+(7.33,16)
+(8.22,17)
+(9.19,18)
+(28.52,19)
+};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\caption{Full SQLite construction-stage attack-label distribution for CICDDoS2019.}
+\label{fig:sqlite_attack_distribution_full:cicddos2019}
+\end{figure*}
+
+
+\begin{figure*}[htbp]
+\centering
+
+\begin{minipage}{0.95\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=\linewidth,
+    height=5.96cm,
+    xmin=0,
+    xmax=100,
+    ymin=0.5,
+    ymax=15.0,
+    xlabel={Flow \%},
+    title={CICIDS2017},
+    ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14},
+    yticklabels={web attack - sql injection,infiltration,web attack - xss,web attack - brute force,ftp-patator,bot,ssh-patator,dos slowhttptest,dos slowloris,dos goldeneye,portscan,benign,ddos,dos hulk},
+    tick label style={font=\scriptsize},
+    label style={font=\scriptsize},
+    title style={font=\scriptsize},
+    nodes near coords,
+    nodes near coords align={horizontal},
+    every node near coord/.append style={font=\tiny},
+    grid=major,
+]
+\addplot coordinates {
+(0.00,1)
+(0.01,2)
+(0.01,3)
+(0.06,4)
+(0.72,5)
+(0.83,6)
+(0.84,7)
+(2.18,8)
+(2.94,9)
+(3.39,10)
+(5.87,11)
+(8.45,12)
+(12.04,13)
+(62.64,14)
+};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\caption{Full final packet-backed benchmark attack-label distribution for CICIDS2017.}
+\label{fig:pkl_attack_distribution_full:cicids2017}
+\end{figure*}
+
+
+\begin{figure*}[htbp]
+\centering
+
+\begin{minipage}{0.95\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=\linewidth,
+    height=4.60cm,
+    xmin=0,
+    xmax=100,
+    ymin=0.5,
+    ymax=11.0,
+    xlabel={Flow \%},
+    title={UNSW-NB15},
+    ytick={1,2,3,4,5,6,7,8,9,10},
+    yticklabels={worms,backdoor,analysis,shellcode,dos,reconnaissance,fuzzers,exploits,normal,generic},
+    tick label style={font=\scriptsize},
+    label style={font=\scriptsize},
+    title style={font=\scriptsize},
+    nodes near coords,
+    nodes near coords align={horizontal},
+    every node near coord/.append style={font=\tiny},
+    grid=major,
+]
+\addplot coordinates {
+(0.16,1)
+(0.35,2)
+(0.43,3)
+(1.52,4)
+(3.60,5)
+(11.66,6)
+(19.84,7)
+(20.07,8)
+(20.15,9)
+(22.23,10)
+};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\caption{Full final packet-backed benchmark attack-label distribution for UNSW-NB15.}
+\label{fig:pkl_attack_distribution_full:unsw_nb15}
+\end{figure*}
+
+
+\begin{figure*}[htbp]
+\centering
+
+\begin{minipage}{0.95\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=\linewidth,
+    height=5.96cm,
+    xmin=0,
+    xmax=100,
+    ymin=0.5,
+    ymax=15.0,
+    xlabel={Flow \%},
+    title={CICDDoS2019},
+    ytick={1,2,3,4,5,6,7,8,9,10,11,12,13,14},
+    yticklabels={mssql,webddos,benign,udp-lag,drdos\_ntp,drdos\_ssdp,drdos\_udp,drdos\_mssql,drdos\_ldap,syn,drdos\_netbios,tftp,drdos\_dns,drdos\_snmp},
+    tick label style={font=\scriptsize},
+    label style={font=\scriptsize},
+    title style={font=\scriptsize},
+    nodes near coords,
+    nodes near coords align={horizontal},
+    every node near coord/.append style={font=\tiny},
+    grid=major,
+]
+\addplot coordinates {
+(0.00,1)
+(0.02,2)
+(3.14,3)
+(8.03,4)
+(8.05,5)
+(8.11,6)
+(8.13,7)
+(8.19,8)
+(8.31,9)
+(8.79,10)
+(9.21,11)
+(9.71,12)
+(9.94,13)
+(10.36,14)
+};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\caption{Full final packet-backed benchmark attack-label distribution for CICDDoS2019.}
+\label{fig:pkl_attack_distribution_full:cicddos2019}
+\end{figure*}

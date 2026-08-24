@@ -1,0 +1,39 @@
+dataset,label,flows
+CICDDoS2019,benign,39141
+CICDDoS2019,drdos_dns,124023
+CICDDoS2019,drdos_ldap,103717
+CICDDoS2019,drdos_mssql,102174
+CICDDoS2019,drdos_netbios,114880
+CICDDoS2019,drdos_ntp,100465
+CICDDoS2019,drdos_snmp,129288
+CICDDoS2019,drdos_ssdp,101152
+CICDDoS2019,drdos_udp,101471
+CICDDoS2019,mssql,8
+CICDDoS2019,syn,109596
+CICDDoS2019,tftp,121108
+CICDDoS2019,udp-lag,100116
+CICDDoS2019,webddos,294
+CICIDS2017,benign,29391
+CICIDS2017,bot,2897
+CICIDS2017,ddos,41850
+CICIDS2017,dos goldeneye,11803
+CICIDS2017,dos hulk,217794
+CICIDS2017,dos slowhttptest,7592
+CICIDS2017,dos slowloris,10214
+CICIDS2017,ftp-patator,2487
+CICIDS2017,infiltration,30
+CICIDS2017,portscan,20412
+CICIDS2017,ssh-patator,2920
+CICIDS2017,web attack - brute force,225
+CICIDS2017,web attack - sql injection,12
+CICIDS2017,web attack - xss,39
+UNSW-NB15,analysis,432
+UNSW-NB15,backdoor,347
+UNSW-NB15,dos,3584
+UNSW-NB15,exploits,20002
+UNSW-NB15,fuzzers,19777
+UNSW-NB15,generic,22158
+UNSW-NB15,normal,20089
+UNSW-NB15,reconnaissance,11628
+UNSW-NB15,shellcode,1511
+UNSW-NB15,worms,158

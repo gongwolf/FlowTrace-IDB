@@ -1,0 +1,73 @@
+% Packet-backed proposed dataset summary
+
+\begin{tabular}{llllll}
+\hline
+dataset & transport & flows & packets & unique\_labels & packets\_per\_flow\_mean \\
+\hline
+CICDDoS2019 & TCP & 220756 & 1816483 & 13 & 8.23 \\
+CICDDoS2019 & UDP & 1026677 & 9126536 & 13 & 8.89 \\
+CICIDS2017 & TCP & 337937 & 4857256 & 14 & 14.37 \\
+CICIDS2017 & UDP & 9729 & 36723 & 1 & 3.77 \\
+UNSW-NB15 & TCP & 61836 & 5012241 & 10 & 81.06 \\
+UNSW-NB15 & UDP & 37850 & 134497 & 9 & 3.55 \\
+\hline
+\end{tabular}
+
+% Packet-backed proposed dataset attack-label summary
+
+\begin{tabular}{llllll}
+\hline
+dataset & label & flows & packets & payload\_packets & payload\_bytes \\
+\hline
+CICDDoS2019 & benign & 39141 & 1259264 & 1113444 & 649575086 \\
+CICDDoS2019 & drdos\_dns & 124023 & 439741 & 439545 & 425188236 \\
+CICDDoS2019 & drdos\_ldap & 103717 & 208126 & 208000 & 304521150 \\
+CICDDoS2019 & drdos\_mssql & 102174 & 204698 & 204642 & 117922330 \\
+CICDDoS2019 & drdos\_netbios & 114880 & 230742 & 230544 & 53548582 \\
+CICDDoS2019 & drdos\_ntp & 100465 & 6452302 & 6448392 & 2819471322 \\
+CICDDoS2019 & drdos\_snmp & 129288 & 259468 & 259136 & 359366152 \\
+CICDDoS2019 & drdos\_ssdp & 101152 & 376915 & 376591 & 141065680 \\
+CICDDoS2019 & drdos\_udp & 101471 & 386512 & 386074 & 140739902 \\
+CICDDoS2019 & mssql & 8 & 16 & 16 & 7992 \\
+CICDDoS2019 & syn & 109596 & 376346 & 376306 & 2279838 \\
+CICDDoS2019 & tftp & 121108 & 482796 & 481520 & 218033536 \\
+CICDDoS2019 & udp-lag & 100116 & 259897 & 258059 & 24344014 \\
+CICDDoS2019 & webddos & 294 & 6196 & 1488 & 1142904 \\
+CICIDS2017 & benign & 29391 & 595022 & 443992 & 341306005 \\
+CICIDS2017 & bot & 2897 & 22305 & 17938 & 10574895 \\
+CICIDS2017 & ddos & 41850 & 538617 & 454887 & 487849279 \\
+CICIDS2017 & dos goldeneye & 11803 & 161515 & 41129 & 113459424 \\
+CICIDS2017 & dos hulk & 217794 & 3067263 & 1332053 & 2608952888 \\
+CICIDS2017 & dos slowhttptest & 7592 & 53128 & 8551 & 4709369 \\
+CICIDS2017 & dos slowloris & 10214 & 78841 & 44361 & 8709127 \\
+CICIDS2017 & ftp-patator & 2487 & 69189 & 39490 & 790259 \\
+CICIDS2017 & infiltration & 30 & 59740 & 59715 & 13740620 \\
+CICIDS2017 & portscan & 20412 & 43195 & 30700 & 1869468 \\
+CICIDS2017 & ssh-patator & 2920 & 160029 & 89906 & 13816924 \\
+CICIDS2017 & web attack - brute force & 225 & 36352 & 23256 & 13351094 \\
+CICIDS2017 & web attack - sql injection & 12 & 124 & 25 & 30154 \\
+CICIDS2017 & web attack - xss & 39 & 8659 & 5583 & 6362223 \\
+UNSW-NB15 & analysis & 432 & 8266 & 3751 & 540450 \\
+UNSW-NB15 & backdoor & 347 & 6484 & 3263 & 574710 \\
+UNSW-NB15 & dos & 3584 & 636962 & 561487 & 575987470 \\
+UNSW-NB15 & exploits & 20002 & 1855285 & 1568665 & 1549573603 \\
+UNSW-NB15 & fuzzers & 19777 & 407404 & 252251 & 138990271 \\
+UNSW-NB15 & generic & 22158 & 272688 & 238178 & 209162092 \\
+UNSW-NB15 & normal & 20089 & 1803486 & 982365 & 823157178 \\
+UNSW-NB15 & reconnaissance & 11628 & 129222 & 55850 & 2194492 \\
+UNSW-NB15 & shellcode & 1511 & 13983 & 6252 & 449268 \\
+UNSW-NB15 & worms & 158 & 12958 & 10851 & 12187813 \\
+\hline
+\end{tabular}
+
+% SQLite construction summary
+
+\begin{tabular}{llll}
+\hline
+dataset & session\_rows & flow\_id\_rows & flow\_id\_label\_count \\
+\hline
+CICIDS2017 & 120000 & 2827677 & 15 \\
+UNSW-NB15 & 2001479 & 2036885 & 10 \\
+CICDDoS2019 & 46090673 & 70427637 & 19 \\
+\hline
+\end{tabular}
